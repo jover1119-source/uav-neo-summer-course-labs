@@ -11,7 +11,7 @@
 /drone-student/library/
 
 # Labs cloned from the selected curriculum repo
-/drone-student/labs/
+/drone-student/labs
 
 # Per-machine runtime and local config
 /drone-student/scripts/.config
@@ -21,3 +21,4 @@
 # Python bytecode
 __pycache__/
 *.pyc
+drone-student/labs
